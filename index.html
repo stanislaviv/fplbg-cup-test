@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bg"><head>
+<!-- Google tag (gtag.js) — FPLBG Cup GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXM6DSSJVE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QXM6DSSJVE');
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FPLBG Cup 2026/27</title><link rel="stylesheet" href="style.css?v=30.6"></head>
+<body><header class="hero">
+<div class="topbar">
+  <div class="sitebrand approved-brand"><span class="cupmark">🏆</span><b>FPLBG Cup 2026/27</b></div>
+  <button id="menuBtn" class="menu">☰</button>
+  <nav id="nav">
+    <a href="#home">⌂ <span>Начало</span></a>
+    <a href="#qualparticipants">☷ <span>Участници</span></a>
+    <a href="#qual">⚯ <span>Квалификации</span></a>
+    <a href="#groupqualified">✓ <span>Класирани</span></a>
+    <a href="#pots">♟ <span>Урни</span></a>
+    <a href="#schedule">▣ <span>Програма</span></a>
+    <a href="#groups">▦ <span>Класиране</span></a>
+    <a href="#playoff">⚑ <span>Плейоф</span></a>
+    <a href="#bracket">♜ <span>Елиминации</span></a>
+    <a href="#rules">▧ <span>Правила</span></a>
+  </nav>
+  <div class="social-links" aria-label="FPLBG социални мрежи">
+    <a href="https://www.facebook.com/groups/256724371365414/" target="_blank" rel="noopener noreferrer" aria-label="FPLBG във Facebook" title="Facebook">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-9h3l.45-3.5H13.5V7.25c0-1.01.28-1.7 1.73-1.7H17V2.42c-.31-.04-1.38-.13-2.62-.13-2.6 0-4.38 1.59-4.38 4.5V9.5H7v3.5h3v9h3.5z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/fplbulgaria?utm_source=ig_web_button_share_sheet&amp;stkn=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="FPLBG в Instagram" title="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm10.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+    </a>
+    <a href="https://www.youtube.com/@fplbg" target="_blank" rel="noopener noreferrer" aria-label="FPLBG в YouTube" title="YouTube">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.4-.44-5.04a2.9 2.9 0 0 0-2.04-2.04C18.98 4.5 12 4.5 12 4.5s-6.98 0-8.52.42A2.9 2.9 0 0 0 1.44 6.96C1 8.6 1 12 1 12s0 3.4.44 5.04a2.9 2.9 0 0 0 2.04 2.04c1.54.42 8.52.42 8.52.42s6.98 0 8.52-.42a2.9 2.9 0 0 0 2.04-2.04C23 15.4 23 12 23 12zm-13.2 3.5v-7l6 3.5-6 3.5z"/></svg>
+    </a>
+  </div>
+</div>
+<div id="home" class="wrap intro"><div>
+<div class="hero-brand"><img src="https://fplbg.com/wp-content/uploads/2021/09/232207912_686651952734195_1037297542968449082_n-283x300.jpg" alt="FPLBG logo"><div><small>ОРГАНИЗИРАНО ОТ</small><strong>FPLBG</strong></div></div>
+<div class="eyebrow">FPLBG CUP • СЕЗОН 2026/27</div><h1>608 отбора.<br><span>Един шампион.</span></h1><p>Квалификации • Групова фаза • Play-off • Директни елиминации</p></div>
+<div class="stage marketing-stage">
+  <img src="assets/fplbg-cup-hero.png" alt="Пътят към FPLBG Cup 2026/27 – формат на турнира">
+</div></div></header>
+<main class="wrap">
+<section class="searchbox"><label>Намери своя отбор</label><div class="searchrow"><input id="search" placeholder="Team ID, отбор или мениджър…"><button onclick="searchTeam()">Търси</button></div><div id="searchResult" class="result muted">Търсенето използва V5 snapshot.</div></section>
+
+<section id="qualparticipants"><div class="sectionhead"><div><small>GW14–GW15 • QUALIFICATION FIELD</small><h2>Участници в квалификациите</h2></div><span id="qualParticipantsCount" class="pill">Избери кръг</span></div>
+<div class="panel"><div class="toolbar"><input id="qualParticipantsSearch" placeholder="Търси Team ID, отбор или мениджър…"><select id="qualParticipantsRound"><option value="">Избери GW…</option><option value="gw14">GW14</option><option value="gw15">GW15</option></select></div><div id="qualParticipantsEmpty" class="emptychoice">Избери <b>GW14</b> или <b>GW15</b>, за да видиш съответния списък.</div><div id="qualParticipantsTable" class="tablewrap full hidden"><table class="fulltable compactlist"><thead id="qualParticipantsHead"></thead><tbody id="qualParticipants"></tbody></table></div></div></section>
+
+<section id="qual"><div class="sectionhead"><div><small>GW14–GW15 • FULL MATCH CARD</small><h2>Квалификации</h2></div><span class="pill">456 → 228 → 360 → 180</span></div>
+<div class="panel"><div class="toolbar"><input id="qualSearch" placeholder="Търси Team ID, отбор или мениджър…"><select id="qualRound"><option value="gw14">GW14 • Кръг 1</option><option value="gw15">GW15 • Кръг 2</option></select></div><div id="qualMatches" class="matchgrid"></div></div></section>
+
+<section id="groupqualified"><div class="sectionhead"><div><small>СЛЕД GW15 • GROUP STAGE FIELD</small><h2>Класирани за груповата фаза</h2></div><span class="pill">200 отбора</span></div>
+<div class="panel"><div class="toolbar"><input id="groupQualifiedSearch" placeholder="Търси Team ID, отбор или мениджър…"></div><div class="tablewrap full"><table class="fulltable compactlist"><thead><tr><th>#</th><th>Team ID</th><th>Отбор</th><th>Мениджър</th><th>Статус</th></tr></thead><tbody id="groupQualified"></tbody></table></div></div></section>
+
+<section id="pots"><div class="sectionhead"><div><small>GROUP STAGE DRAW</small><h2>Урни</h2></div><span class="pill">10 × 20 отбора</span></div><div class="panel potssearchpanel"><div class="toolbar"><input id="potsSearch" placeholder="Търси Team ID, отбор или мениджър…"></div><div id="potsSearchResult" class="result muted">Въведи Team ID, име на отбор или мениджър, за да видиш в коя урна е.</div></div><div id="potsGrid" class="potsgrid"></div></section>
+
+<section id="schedule"><div class="sectionhead"><div><small>GW16–GW25 • 10 КРЪГА</small><h2>Програма</h2></div><span class="pill">100 мача на кръг</span></div>
+<div class="panel"><div class="toolbar"><input id="scheduleSearch" placeholder="Търси Team ID или отбор…"><select id="scheduleRound"><option value="gw16">Кръг 1 • GW16</option><option value="gw17">Кръг 2 • GW17</option><option value="gw18">Кръг 3 • GW18</option><option value="gw19">Кръг 4 • GW19</option><option value="gw20">Кръг 5 • GW20</option><option value="gw21">Кръг 6 • GW21</option><option value="gw22">Кръг 7 • GW22</option><option value="gw23">Кръг 8 • GW23</option><option value="gw24">Кръг 9 • GW24</option><option value="gw25">Кръг 10 • GW25</option></select></div><div id="scheduleSummary" class="roundsummary"></div><div id="scheduleMatches" class="matchgrid"></div></div></section>
+
+<section id="groups"><div class="sectionhead"><div><small>GW16–GW25 • FULL TABLE</small><h2>Групово класиране</h2></div><span class="pill">200 отбора</span></div><div class="panel"><div class="toolbar"><input id="tableSearch" placeholder="Търси отбор, мениджър или Team ID…"><select id="statusFilter"><option value="">Всички</option><option value="Qualified">Direct</option><option value="Play-off">Play-off</option><option value="Eliminated">Out</option></select></div><div class="tablewrap full"><table class="fulltable"><thead><tr><th>#</th><th>Status</th><th>Team ID</th><th>Отбор</th><th>Мениджър</th><th>MP</th><th>GD</th><th>Pts GW14–25</th><th>W</th><th>D</th><th>L</th><th>Max</th></tr></thead><tbody id="standings"></tbody></table></div><div class="legend"><i class="direct"></i> 1–32 Direct &nbsp; <i class="po"></i> 33–96 Play-off &nbsp; <i class="out"></i> 97–200 Out</div></div></section>
+
+<section id="playoff"><div class="sectionhead"><div><small>GW26–GW27 • FULL MATCH CARD</small><h2>Play-off</h2></div><span class="pill">64 отбора • 32 двойки</span></div>
+<div class="panel"><div class="toolbar"><input id="poSearch" placeholder="Търси Team ID, отбор или мениджър…"></div><div id="playoffMatches" class="matchgrid"></div></div></section>
+
+<section id="bracket"><div class="sectionhead"><div><small>GW28–GW38 • FULL BRACKET DATA</small><h2>Директни елиминации</h2></div><span class="pill">64 → Champion</span></div>
+<div class="panel"><div class="toolbar"><input id="koSearch" placeholder="Търси Team ID, отбор или мениджър…"><select id="koRound"><option value="r32">1/32 • GW28–29</option><option value="r16">1/16 • GW30–31</option><option value="r8">1/8 • GW32–33</option><option value="r4">1/4 • GW34–35</option><option value="r2">1/2 • GW36–37</option><option value="final">Финал • GW38</option></select><div class="viewtoggle"><button id="cardsBtn" class="active" onclick="setKOView('cards')">Карти</button><button id="treeBtn" onclick="setKOView('tree')">Турнирна схема</button></div></div>
+<div id="koSummary" class="roundsummary"></div><div id="knockoutMatches" class="matchgrid"></div><div id="bracketTree" class="brackettree hidden"></div></div></section>
+
+<section id="rules"><div class="sectionhead"><div><small>OFFICIAL • FULL TEXT</small><h2>Правила</h2></div><span class="pill">Rules V6 • 26.09.2026</span></div><div id="rulesFull" class="panel rules"></div></section>
+</main><footer><div class="wrap"><b>FPLBG CUP 2026/27</b><span>V30.8.9 • Phase-aware placeholders + live group standings • Rules V6</span><span class="devcredit">Developed by Stanislav Ivanov • FPLBG • 2026</span></div></footer>
+<script src="loader.js?v=30.8.9"></script></body></html>
