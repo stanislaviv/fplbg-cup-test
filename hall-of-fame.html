@@ -26,18 +26,20 @@
 <section class="hero" aria-labelledby="page-title"><h1 id="page-title">HALL OF FAME</h1><p>Историята на турнира</p><div class="hero-photo" role="img" aria-label="Златна футболна купа на стадион"></div></section>
 <section aria-labelledby="last-title"><h2 class="sr-only" id="last-title">Последен завършен сезон</h2><div id="featured"></div></section>
 <section aria-labelledby="archive-title"><h2 class="sr-only" id="archive-title">Архив по сезони</h2><div class="archive" id="archive"></div></section>
-<p class="preview">TEST визуализация – имената и резултатите предстои да бъдат потвърдени.</p>
+<p class="preview">TEST визуализация – предстои допълване на липсващите имена на отборите.</p>
 </main>
 <footer class="foot"><div class="wrap"><span>FPL BG CUP · Hall of Fame</span><a href="index.html#home">Връщане към основния сайт ↑</a></div></footer>
 <script>
 // Исторически архив: добави един запис за всеки завършен сезон.
 // Попълни manager и team само по потвърден официален резултат.
 const seasons = [
-  {season:"2025/26", champion:{manager:"",team:""}, finalist:{manager:"",team:""}, score:""},
-  {season:"2024/25", champion:{manager:"",team:""}, finalist:{manager:"",team:""}, score:""},
-  {season:"2023/24", champion:{manager:"",team:""}, finalist:{manager:"",team:""}, score:""},
-  {season:"2022/23", champion:{manager:"",team:""}, finalist:{manager:"",team:""}, score:""},
-  {season:"2021/22", champion:{manager:"",team:""}, finalist:{manager:"",team:""}, score:""}
+  {season:"2025/26", champion:{manager:"Константин Куцаров",team:""}, finalist:{manager:"Венцислав Кръстев",team:""}, score:""},
+  {season:"2024/25", champion:{manager:"Любомир Сираков",team:""}, finalist:{manager:"Димо Веселинов",team:""}, score:""},
+  {season:"2023/24", champion:{manager:"Мирослав Димитров",team:""}, finalist:{manager:"Кристиан Димитров",team:""}, score:""},
+  {season:"2022/23", champion:{manager:"Станислав Величков",team:""}, finalist:{manager:"Иван Кръстилов",team:""}, score:""},
+  {season:"2021/22", champion:{manager:"Йордан Чапалов",team:""}, finalist:{manager:"Милко Йовчев",team:""}, score:""},
+  {season:"2020/21", champion:{manager:"Костадин Иванов",team:"MIlan"}, finalist:{manager:"Милко Йовчев",team:"Lost Boyz"}, score:""},
+  {season:"2019/20", champion:{manager:"Дончо Атанасов",team:"MaraDon4o"}, finalist:{manager:"Младен Заманов",team:"BEARTOOTH"}, score:""}
 ];
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
 function plaque(p,isChampion){const card=el("div","plaque "+(isChampion?"gold":"silver")+(!p.manager?" pending":""));const icon=el("div","emblem",isChampion?"🏆":"🥈");icon.setAttribute("aria-hidden","true");card.append(icon,el("p","role",isChampion?"ШАМПИОН":"ФИНАЛИСТ"),el("p","person",p.manager||"Име на мениджъра"),el("p","team",p.team||"Име на отбора"));return card}
